@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Definición de la paleta de colores y variables en el motor de Tailwind v4 */
+@theme {
+  --color-brand-bg: #f8fafc;
+  --color-brand-card: #ffffff;
+  --color-brand-text: #334155;
+  --color-brand-title: #0f172a;
+  --color-brand-border: #e2e8f0;
+  
+  --color-primary: #8b5cf6;
+  --color-primary-hover: #7c3aed;
+  --color-primary-light: #f5f3ff;
+}
+
+/* Modo Oscuro automático */
+@media (prefers-color-scheme: dark) {
+  @theme {
+    --color-brand-bg: #0f172a;
+    --color-brand-card: #1e293b;
+    --color-brand-text: #94a3b8;
+    --color-brand-title: #f8fafc;
+    --color-brand-border: #334155;
+
+    --color-primary: #a78bfa;
+    --color-primary-hover: #c4b5fd;
+    --color-primary-light: rgba(167, 139, 250, 0.1);
+  }
+}
+
+/* Resets básicos para que el layout ocupe el 100% de la pantalla sin scrollbars innecesarios */
+html, body, #root {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
